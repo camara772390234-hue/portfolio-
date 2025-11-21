@@ -1,0 +1,205 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+}
+
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.accueil {
+  height: calc(100vh - 56px); 
+  background: linear-gradient(to right, #0d1b2a, #1b263b);
+  color: #ffffff;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #e0e1dd;
+}
+
+p {
+  color: #cbd5e1;
+}
+
+.btn-primary {
+  background-color: #0077b6;
+  border: none;
+}
+
+.btn-outline-light {
+  border-color: #e0e1dd;
+  color: #e0e1dd;
+}
+.invisible {
+  opacity: 0;
+}
+
+.fade-in {
+  animation: fadeIn 1.5s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.typing {
+  display: inline-block;
+  border-right: 2px solid #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(40, end), blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+#apropos {
+  background : linear-gradient(to right, #0d1b2a, #1b263b);
+}
+
+#texteApropos {
+  min-height: 100px;
+  color: white;
+}
+
+.services-section {
+  background: rgb(5, 5, 27);
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.services-section h2 {
+  font-size: 2.5em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.services-section .intro {
+  font-size: 1.2em;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin: 20px auto;
+  max-width: 600px;
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card h3 {
+  font-size: 1.5em;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 1em;
+  color: #444;
+}
+
+/* Section Portfolio */
+#portfolio {
+  background : linear-gradient(to right, #0d1b2a, #1b263b);
+  padding: 60px 0;
+  background-color: #0d1b2a;
+}
+.section-personnalisee {
+  background-color: #1a1a2e; /* bleu nuit */
+  color: #ffffff;
+  padding: 60px 20px;
+}
+
+#portfolio h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: linear-gradient(to right, #0d1b2a, #1b263b);
+}
+
+#portfolio p.lead {
+  color: #495057;
+  font-size: 1.2rem;
+}
+
+/* Cartes de projet */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Bouton Voir plus */
+.btn-outline-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: #025582;
+  color: #fff;
+  border-color: #013e5f;
+}
+
+/* Section Témoignages */
+#temoignages {
+  background: linear-gradient(to right, #f0f4f8, #d9e3f0);
+  padding: 60px 20px;
+}
+
+#temoignages h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+/* Cartes */
+.card {
+    color: #4e0606;
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #0077b6;
+}
+
+.card-text {
+  font-style: italic;
+  color: #343a40;
+}

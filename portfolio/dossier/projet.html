@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Développeuse Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand" href="#">Mariama Dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="apropos.html">apropos</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+<!--projet-->
+  <div class="container-fluid py-5" style="background-color:rgb(5, 5, 32)">
+    <h1 class="text-center mb-4 text-white">Mes Projets</h1>
+    <p class="lead text-center text-white mb-5">
+      Voici quelques-unes de mes réalisations en développement web. Chaque projet reflète ma passion pour le code, le design et l'expérience utilisateur.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/images1.jpeg" class="card-img-top" alt=" images1">
+          <div class="card-body">
+            <h5 class="card-title">site pour sentiment</h5>
+            <p class="card-text">Un site qui nous permet d'exprimer nos sentiment .Il affiche une page accueillante une image douce et une video apaisante et des boutons pour choisir nos humeur.  </p>
+            <p><strong>Technos :</strong> HTML, CSS, Bootstrap</p>
+            <button class="btn btn-outline-primary" onclick="showDetails('projet2')">Voir plus</button>
+            <div id="projet1" class="mt-2 text-muted d-none">Ajout d'un formulaire de contact, animations CSS, hébergement sur GitHub Pages.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/photographe.jpeg" class="card-img-top" alt="photographe">
+          <div class="card-body">
+            <h5 class="card-title">portfolio d'un photographe</h5>
+            <p class="card-text">Une site qui affiche une galerie de photo  accompagnée d'informations sur son style, ses services, son parcours et ses coordonnées.  </p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+            <button class="btn btn-outline-primary" onclick="showDetails('projet2')">Voir plus</button>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l'API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/Sante.jpeg" class="card-img-top" alt="sante">
+          <div class="card-body">
+            <h5 class="card-title">sama santé</h5>
+            <p class="card-text">Une site qui affiche la sante de l</p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+            <button class="btn btn-outline-primary" onclick="showDetails('projet2')">Voir plus</button>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l'API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/education.jpeg" class="card-img-top" alt="education">
+          <div class="card-body">
+            <h5 class="card-title">site pour education</h5>
+            <p class="card-text">Une site qui une page accueellante , nos formations et une page d'equipe , des photos et une contact.</p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+            <button class="btn btn-outline-primary" onclick="showDetails('projet2')">Voir plus</button>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l’API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+     
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/legumes.jpg" class="card-img-top" alt="legumes">
+          <div class="card-body">
+            <h5 class="card-title">site pour fruit et legume</h5>
+            <p class="card-text">Une site qui une page accueellante , nos formations et une page d'equipe , des photos et une contact.</p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+            <button class="btn btn-outline-primary" onclick="showDetails('projet2')">Voir plus</button>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l’API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+      <!-- Tu peux ajouter d'autres projets ici -->
+    </div>
+  </div>
+    </div>
+ </div>
+  
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

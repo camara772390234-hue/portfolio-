@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Développeuse Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand" href="#">Mariama Dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="apropos.html">apropos</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+ <!--contact-->
+
+ 
+  <div class="container_fluid py-5" style="background-color: rgb(5, 5, 32);">
+    <h1 class="text-center text-white
+     mb-4">Contactez-moi</h1>
+    <p class="lead text-center mb-5">Vous pouvez m'écrire directement ou m'envoyer un message via vos réseaux préférés.</p>
+
+    <!-- Formulaire d'inscription -->
+    <form id="contactForm" class="mb-5 ">
+      <div class="mb-3 text-white">
+        <label for="name" class="form-label">Nom complet</label>
+        <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+      </div>
+      <div class="mb-3 text-white">
+        <label for="email" class="form-label">Adresse email</label>
+        <input type="email" class="form-control" id="email" placeholder="exemple@gmail.com" required>
+      </div>
+      <div class="mb-3 text-white">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Votre message..." required></textarea>
+      </div>
+    </form>
+ 
+    <!-- Boutons de contact -->
+    <div class="text-center">
+      <a href="https://wa.me/221785901626" target="_blank" class="btn btn-success m-2">WhatsApp</a>
+      <a href="mailto:mc1733266@gmail.com" class="btn btn-danger m-2">Gmail</a>
+      <a href="https://www.instagram.com/votreprofil" target="_blank" class="btn btn-warning m-2">Instagram</a>
+    </div>
+  </div>
+
+
+  
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

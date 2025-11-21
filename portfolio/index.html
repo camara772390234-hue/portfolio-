@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Développeuse Web</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Portfolio de Mariama Camara, développeuse web passionnée par la création de sites modernes et accessibles.">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand" href="#">Mariama Dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="dossier/apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="dossier/services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="dossier/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Accueil -->
+  <div class="container-fluid accueil d-flex align-items-center justify-content-center">
+    <div class="row w-100">
+      <!-- Image -->
+      <div class="col-md-6 d-flex align-items-center justify-content-center">
+        <img id="photo" src="images/IMG_5189.jpg" alt="Développeuse Web" class="img-fluid w-75 h-auto">
+      </div>
+      <!-- Texte -->
+      <div class="col-md-6 d-flex flex-column justify-content-center text-center">
+        <h1 id="titre" class="mb-3">Bonjour, je suis Mariama</h1>
+        <p id="texte" class="lead mb-4">Développeuse Web passionnée par la création d'expériences numériques modernes et accessibles.</p>
+        <div id="boutons">
+          <a href="projet.html" class="btn btn-primary me-2">Voir mes projets</a>
+          <a href="temoignages.html" class="btn btn-primary me-2">Voir mes témoignages</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- À propos -->
+  <section id="apropos" class="container-fluid py-5 bg-light">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start px-5">
+        <h2 class="mb-4 text-dark">À propos de moi</h2>
+        <p id="texteApropos" class="fs-5">Je suis développeuse web spécialisée dans le front-end et la création d’expériences immersives.</p>
+        <ul class="list-unstyled text-dark">
+          <li>💻 <strong>Langages :</strong> HTML, CSS, JavaScript</li>
+          <li>🎨 <strong>Spécialité :</strong> Front-end, pages dynamiques, UX</li>
+          <li>🕊️ <strong>Vision :</strong> Créer des interfaces modernes, intuitives et inclusives.</li>
+        </ul>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="images/IMG_5191.jpg" alt="Moi" class="img-fluid w-75 h-auto">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services-section text-center py-5">
+    <h2>✨ Mes Services</h2>
+    <p class="intro">Je crée des expériences numériques qui rassurent, inspirent et valorisent votre univers.</p>
+    <div class="service-card"><h3>🎨 Sites web immersifs</h3><p>Design sur mesure, responsive et émotionnel.</p></div>
+    <div class="service-card"><h3>📸 Portfolios pour créatifs</h3><p>Galeries dynamiques et filtres personnalisés.</p></div>
+    <div class="service-card"><h3>🛍️ Pages produits thématiques</h3><p>Formulaires connectés (WhatsApp, email…).</p></div>
+    <div class="service-card"><h3>🧩 Intégration & Déploiement</h3><p>Mise en ligne sur GitHub Pages, accessibilité renforcée.</p></div>
+  </section>
+
+  <!-- Projets -->
+  <div class="container-fluid py-5" style="background-color:rgb(5, 5, 32)">
+    <h1 class="text-center mb-4 text-white">Mes Projets</h1>
+    <p class="lead text-center text-white mb-5">
+      Voici quelques-unes de mes réalisations en développement web. Chaque projet reflète ma passion pour le code, le design et l’expérience utilisateur.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/images1.jpeg" class="card-img-top" alt=" images1">
+          <div class="card-body">
+            <h5 class="card-title">site pour sentiment</h5>
+            <p class="card-text"> Un site qui nous permet d'exprimer nos sentiments. Il affiche une page accueillante,
+          une image douce, une vidéo apaisante et des boutons pour choisir notre humeur.</p>
+            <p><strong>Technos :</strong> HTML, CSS, Bootstrap</p>
+            <a href="#" target="_blank" class="btn btn-outline-primary">Voir plus</a>
+            <div id="projet1" class="mt-2 text-muted d-none">Ajout d'un formulaire de contact, animations CSS, hébergement sur GitHub Pages.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="" class="card-img-top" alt="photographe">
+          <div class="card-body">
+            <h5 class="card-title">portfolio d'un photographe</h5>
+            <p class="card-text">Une site qui affiche une galerie de photo  accompagnée d'informations sur son style, ses services, son parcours et ses coordonnées.  </p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+             <a href="#" target="_blank" class="btn btn-outline-primary">Voir plus</a>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l'API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+
+      
+
+       <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/education.jpeg" class="card-img-top" alt="education">
+          <div class="card-body">
+            <h5 class="card-title">site pour education</h5>
+            <p class="card-text">Ce site présente une structure de formation avec une page d'accueil chaleureuse, une section dédiée aux formations proposées, une présentation de l'équipe pédagogique, une galerie photo et une page de contact. Il est conçu pour être responsive, accessible sur tous les appareils, et intègre des fonctionnalités dynamiques comme l'API OpenWeatherMap..</p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+             <a href="#" target="_blank" class="btn btn-outline-primary">Voir plus</a>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l'API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+     
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/legumes.jpg" class="card-img-top" alt="legumes">
+          <div class="card-body">
+            <h5 class="card-title">site pour fruit et legume</h5>
+            <p class="card-text">Ce site présente une sélection de légumes, fruits et poissons frais, avec des pages thématiques immersives pour chaque catégorie. Chaque produit est mis en valeur par des visuels, des descriptions et un formulaire de commande simple, avec envoi direct via WhatsApp. Le design est responsive, chaleureux et pensé pour rassurer l'utilisateur tout en facilitant l'achat.</p>
+            <p><strong>Technos :</strong> HTML, CSS, JavaScript, API</p>
+            <a href="#" target="_blank" class="btn btn-outline-primary">Voir plus</a>
+            <div id="projet2" class="mt-2 text-muted d-none">Utilisation de l'API OpenWeatherMap, gestion des erreurs, design responsive.</div>
+          </div>
+        </div>
+      </div>
+
+
+  <!-- Témoignages -->
+  <div class="container-fluid py-5" style="background-color:rgb(3, 3, 34)">
+    <h1 class="text-center text-white mb-5">Témoignages</h1>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title text-uppercase text-secondary">Fatou Ndiaye</h5>
+            <p class="card-text mt-3">“Une développeuse très professionnelle, à l'écoute et rapide. Son travail est impeccable !”</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title text-uppercase text-secondary">Mamadou Diallo</h5>
+            <p class="card-text mt-3">“Son site vitrine pour notre entreprise a boosté notre visibilité. Merci pour ton talent !”</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+             <h5 class="card-title text-uppercase text-secondary">Aïssatou, photographe</h5>
+            <p class="card-text mt-3">“Naviguer sur son site, c'est comme entrer dans un cocon numérique.”</p>
+          </div>
+       </div>
+       </div>
+
+       
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+             <h5 class="card-title text-uppercase text-secondary">Fatou, thérapeute</h5>
+            <p class="card-text mt-3">“Chaque bouton semble me dire : tu es le bienvenu.”</p>
+          </div>
+       </div>
+       </div>
+
+       <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+             <h5 class="card-title text-uppercase text-secondary">Amadou, designer</h5>
+            <p class="card-text mt-3">“Mariama transforme le code en émotion. C'est magique.”</p>
+          </div>
+       </div>
+       </div>
+
+      <div class="col-md-6">
+  <div class="card shadow-sm h-100">
+    <div class="card-body">
+      <h5 class="card-title text-uppercase text-secondary">Aïssatou Sow</h5>
+      <p class="card-text mt-3">“Son sens du détail et sa maîtrise du responsive design ont vraiment donné vie à notre site. Bravo !”</p>
+    </div>
+  </div>
+</div>
+
+ <div class="col-md-6">
+  <div class="card shadow-sm h-100">
+    <div class="card-body">
+      <h5 class="card-title text-uppercase text-secondary">Ousmane Ba</h5>
+      <p class="card-text mt-3">“Une collaboration fluide et agréable. Elle a su comprendre nos besoins et les transformer en solutions efficaces.”</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card shadow-sm h-100">
+    <div class="card-body">
+      <h5 class="card-title text-uppercase text-secondary">Khady Diop</h5>
+      <p class="card-text mt-3">“Créative, rapide et très professionnelle. Je recommande vivement ses services à toute entreprise !”</p>
+    </div>
+  </div>
+</div>
+ 
+    </div>
+  </div>
+
+
+  <!-- Contact -->
+  <div class="container-fluid py-5" style="background-color: rgb(5, 5, 32);">
+    <h1 class="text-center text-white mb-4">Contactez-moi</h1>
+    <p class="lead text-center mb-5 text-white">Vous pouvez m'écrire directement ou m'envoyer un message via vos réseaux préférés.</p>
+    <form id="contactForm" class="mb-5">
+      <div class="mb-3">
+        <label for="name" class="form-label text-white">Nom complet</label>
+        <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label text-white">Adresse email</label>
+        <input type="email" class="form-control" id="email" placeholder="exemple@gmail.com" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label text-white">Message</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Votre message..." required></textarea>
+      </div>
+    </form>
+    <div class="text-center">
+      <a href="https://wa.me/221785901626" target="_blank" class="btn btn-success m-2">WhatsApp</a>
+      <a href="mailto:mc1733266@gmail.com" class="btn btn-danger m-2">Gmail</a>
+      <a href="https://www.instagram.com/votreprofil" target="_blank" class="btn btn-warning m-2">Instagram</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-4 pb-2 mt-5">
+    <div class="container-fluid text-center">
+      <h5 class="mb-3">Développeuse Web – Mariama Camara</h5>
+      <div class="mb-3">
+        <a href="https://wa.me/221785901626" target="_blank" class="btn btn-outline-light btn-sm mx-1">WhatsApp</a>
+        <a href="mailto:mc1733266@gmail.com" class="btn btn-outline-light btn-sm mx-1">Gmail</a>
+        <a href="https://www.instagram.com/votreprofil" target="_blank" class="btn btn-outline-light btn-sm mx-1">Instagram</a>
+        <a href="https://github.com/mariama-camara" target="_blank" class="btn btn-outline-light btn-sm mx-1">GitHub</a>
+      </div>
+      <p class="small mb-0">&copy; 2025 Tous droits réservés. Créé avec ❤️ et du code.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
